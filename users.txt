@@ -1,0 +1,4 @@
+admin|$2y$10$ZRUpkW33ftIEWBk45jrue.H9g1CC/wKmoop4l6lPlgF0HczrPpvRy|1990-12-07
+login|$2y$10$gUtjWhvK93Luow9cL9uI1O3t/g5zX7gWi5Q7qdWvPr32BAXlSxAp2|1994-12-12
+logun|$2y$10$gUIBYzWqyt2Sa0gRx/pN/uvINGb190CVnyGwk0ShMKpl/q37vFV/i|1988-12-08
+logik|$2y$10$IV5iYuz.UsBE3q9koxqToudMVlRRfWrUY9Z/rS1/aVw9Iqz3Q2zdm|1987-12-09
